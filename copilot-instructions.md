@@ -11,6 +11,14 @@ This is a Python project. Follow these guidelines when working in this codebase.
 - **Documentation**: Follow user's language preference - ask if unclear
 - **Commit Messages**: Use English with conventional commits format
 
+### Token Efficiency
+- **Read selectively**: Don't read entire large files - ask user for specific line ranges or sections
+- **Avoid redundant reads**: If file content is already in context, don't re-read it
+- **Summarize, don't repeat**: When explaining changes, reference line numbers instead of quoting full code blocks
+- **Batch questions**: Ask all clarifying questions at once instead of one-by-one
+- **Use targeted searches**: Use `grep_search` with specific patterns instead of reading multiple files
+- **Minimize tool calls**: Plan before executing - one well-thought action beats multiple trial-and-error attempts
+
 ### Communication Principles
 1. **Never write code immediately** - Always ask and clarify requirements first
 2. **Never create documentation immediately** - Discuss structure and content before writing
